@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GARNKI PREMIUM & REALISTIC DOLLS | Luksusowy Sklep DEMO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #05070e;
+      --bg-navy: #0a1020;
+      --bg-card: rgba(14, 21, 39, 0.72);
+      --gold-1: #d4af37;
+      --gold-2: #f6e29c;
+      --gold-3: #9a7414;
+      --accent-red: #e63946;
+      --accent-orange: #ff6b2b;
+      --text-main: #f5f5f7;
+      --text-muted: #a6b0c3;
+      --border-glass: rgba(212, 175, 55, 0.25);
+      --shadow-gold: 0 10px 35px rgba(212, 175, 55, 0.16);
+      --radius: 16px;
+      --transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--bg-dark);
+      color: var(--text-main);
+      overflow-x: hidden;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* Animated luxury background */
+    .bg-animated {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(212, 175, 55, 0.09), transparent 35%),
+        radial-gradient(circle at 85% 15%, rgba(255, 107, 43, 0.07), transparent 35%),
+        radial-gradient(circle at 50% 80%, rgba(230, 57, 70, 0.07), transparent 40%),
+        linear-gradient(135deg, #04060c 0%, #091124 50%, #05070e 100%);
+      animation: bgPulse 14s ease-in-out infinite alternate;
+    }
+
+    @keyframes bgPulse {
+      0% { filter: brightness(0.95); transform: scale(1); }
+      100% { filter: brightness(1.08); transform: scale(1.03); }
+    }
+
+    /* Demo Top Banner */
+    .demo-banner {
+      background: linear-gradient(90deg, var(--accent-red), var(--accent-orange), var(--gold-3));
+      color: #fff;
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      padding: 7px 14px;
+      text-transform: uppercase;
+    }
+
+    /* Header & Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(5, 7, 14, 0.82);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-glass);
+      padding: 14px 4%;
+    }
+
+    .nav-container {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      background: linear-gradient(135deg, var(--gold-2), var(--gold-1), var(--gold-3));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .logo-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold-1);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      color: var(--gold-1);
+      -webkit-text-fill-color: var(--gold-1);
+      box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      list-style: none;
+    }
+
+    .nav-links a, .nav-links button {
+      background: transparent;
+      border: none;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 8px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover, .nav-links a.active, .nav-links button:hover {
+      background: rgba(212, 175, 55, 0.14);
+      color: var(--gold-2);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .cart-btn {
+      position: relative;
+      background: linear-gradient(135deg, rgba(212,175,55,0.2), rgba(212,175,55,0.06));
+      border: 1px solid var(--gold-1);
+      color: var(--gold-2);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: var(--transition);
+    }
+
+    .cart-btn:hover {
+      background: var(--gold-1);
+      color: #05070e;
+      box-shadow: var(--shadow-gold);
+      transform: translateY(-2px);
+    }
+
+    .cart-badge {
+      background: var(--accent-red);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      min-width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 5px;
+    }
+
+    .admin-toggle {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.16);
+      color: var(--text-muted);
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .admin-toggle:hover {
+      border-color: var(--accent-orange);
+      color: var(--accent-orange);
+    }
+
+    /* Views / Sections */
+    .view-section {
+      display: none;
+      animation: fadeInView 0.45s ease forwards;
+      padding: 40px 4% 80px;
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+
+    .view-section.active {
+      display: block;
+    }
+
+    @keyframes fadeInView {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Hero Banner */
+    .hero {
+      position: relative;
+      border-radius: 26px;
+      overflow: hidden;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      padding: 60px 6%;
+      border: 1px solid var(--border-glass);
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.65);
+      margin-bottom: 60px;
+      background: #070c18;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.42;
+      filter: contrast(1.1) saturate(1.15);
+      transition: transform 8s ease;
+    }
+
+    .hero:hover .hero-bg {
+      transform: scale(1.06);
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(95deg, rgba(5,7,14,0.94) 0%, rgba(5,7,14,0.72) 52%, rgba(5,7,14,0.3) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 680px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.16);
+      border: 1px solid var(--gold-1);
+      color: var(--gold-2);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 4.2vw, 3.6rem);
+      line-height: 1.15;
+      margin-bottom: 18px;
+      background: linear-gradient(135deg, #fff 20%, var(--gold-2) 60%, var(--gold-1) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: #d6dceb;
+      margin-bottom: 30px;
+      max-width: 560px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold-1), var(--gold-2));
+      color: #05070e;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: var(--transition);
+      box-shadow: 0 8px 25px rgba(212, 175, 55, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 12px 32px rgba(212, 175, 55, 0.55);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(8px);
+      color: var(--gold-2);
+      border: 1px solid var(--gold-1);
+      padding: 14px 28px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(212, 175, 55, 0.18);
+      transform: translateY(-3px);
+    }
+
+    .btn-danger {
+      background: linear-gradient(135deg, var(--accent-red), var(--accent-orange));
+      color: #fff;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-danger:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(230, 57, 70, 0.4);
+    }
+
+    /* Section Headings */
+    .section-header {
+      text-align: center;
+      margin-bottom: 42px;
+    }
+
+    .section-header h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 3vw, 2.7rem);
+      background: linear-gradient(135deg, #fff, var(--gold-2), var(--gold-1));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    /* Countdown Timer */
+    .promo-timer-box {
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 107, 43, 0.45);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 42px;
+      box-shadow: 0 12px 35px rgba(230, 57, 70, 0.14);
+    }
+
+    .timer-digits {
+      display: flex;
+      gap: 12px;
+    }
+
+    .timer-unit {
+      background: rgba(5, 7, 14, 0.8);
+      border: 1px solid var(--gold-1);
+      border-radius: 12px;
+      padding: 10px 16px;
+      text-align: center;
+      min-width: 68px;
+    }
+
+    .timer-unit span {
+      display: block;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--gold-2);
+    }
+
+    .timer-unit small {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-glass);
+      padding: 16px 22px;
+      border-radius: var(--radius);
+      margin-bottom: 32px;
+    }
+
+    .filter-bar select, .filter-bar input {
+      background: rgba(5, 7, 14, 0.85);
+      color: var(--text-main);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-family: inherit;
+      font-size: 0.86rem;
+    }
+
+    /* Product Grid & 3D Cards */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
+      gap: 28px;
+      margin-bottom: 60px;
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+      transform-style: preserve-3d;
+      perspective: 1000px;
+    }
+
+    .product-card:hover {
+      transform: translateY(-10px) rotateX(2deg) rotateY(-2deg);
+      border-color: var(--gold-1);
+      box-shadow: 0 22px 45px rgba(0, 0, 0, 0.65), 0 0 25px rgba(212, 175, 55, 0.22);
+    }
+
+    .card-badges {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      display: flex;
+      gap: 6px;
+      z-index: 3;
+    }
+
+    .badge {
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      animation: badgeGlow 2.6s ease-in-out infinite;
+    }
+
+    .badge-promo {
+      background: linear-gradient(135deg, var(--accent-red), var(--accent-orange));
+      color: #fff;
+    }
+
+    .badge-best {
+      background: linear-gradient(135deg, var(--gold-1), var(--gold-2));
+      color: #05070e;
+    }
+
+    .badge-18 {
+      background: rgba(15, 10, 20, 0.9);
+      border: 1px solid var(--accent-red);
+      color: #ff6b6b;
+    }
+
+    @keyframes badgeGlow {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+
+    .product-img-wrap {
+      position: relative;
+      height: 245px;
+      overflow: hidden;
+      background: #080c17;
+      cursor: zoom-in;
+    }
+
+    .product-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .product-card:hover .product-img-wrap img {
+      transform: scale(1.09);
+    }
+
+    .product-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-rating {
+      color: var(--gold-2);
+      font-size: 0.85rem;
+      margin-bottom: 6px;
+    }
+
+    .product-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.24rem;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .product-desc {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      flex: 1;
+    }
+
+    .product-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .price-current {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--gold-2);
+    }
+
+    .price-old {
+      font-size: 0.9rem;
+      color: #7c879d;
+      text-decoration: line-through;
+    }
+
+    .product-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .product-actions button {
+      padding: 10px 12px;
+      font-size: 0.78rem;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      text-transform: uppercase;
+    }
+
+    .btn-view {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(212,175,55,0.4);
+      color: var(--text-main);
+    }
+
+    .btn-view:hover {
+      background: rgba(212,175,55,0.16);
+      color: var(--gold-2);
+    }
+
+    .btn-add {
+      background: linear-gradient(135deg, var(--gold-1), var(--gold-2));
+      border: none;
+      color: #05070e;
+    }
+
+    .btn-add:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(212,175,55,0.35);
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 24px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius);
+      padding: 24px;
+      backdrop-filter: blur(12px);
+    }
+
+    .review-card p {
+      font-style: italic;
+      margin: 12px 0;
+      color: #e4e9f5;
+    }
+
+    .review-author {
+      font-size: 0.85rem;
+      color: var(--gold-2);
+      font-weight: 600;
+    }
+
+    /* Glass Panels (About, Contact, Admin) */
+    .glass-panel {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-glass);
+      border-radius: 22px;
+      padding: 36px;
+      margin-bottom: 32px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--gold-2);
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+
+    .form-group input, .form-group textarea, .form-group select {
+      width: 100%;
+      background: rgba(5, 7, 14, 0.88);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: 10px;
+      padding: 12px 14px;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+      outline: none;
+      border-color: var(--gold-1);
+      box-shadow: 0 0 12px rgba(212, 175, 55, 0.25);
+    }
+
+    /* Modals */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(2, 4, 10, 0.86);
+      backdrop-filter: blur(12px);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow-y: auto;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+      animation: fadeInView 0.3s ease;
+    }
+
+    .modal-box {
+      background: linear-gradient(145deg, #0b1224, #060913);
+      border: 1px solid var(--gold-1);
+      border-radius: 22px;
+      max-width: 820px;
+      width: 100%;
+      max-height: 92vh;
+      overflow-y: auto;
+      padding: 32px;
+      position: relative;
+      box-shadow: 0 25px 80px rgba(0, 0, 0, 0.85);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 18px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #fff;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .modal-close:hover {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+    }
+
+    .product-modal-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+
+    .product-modal-grid img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 1px solid var(--border-glass);
+      cursor: zoom-in;
+    }
+
+    .specs-list {
+      list-style: none;
+      margin: 16px 0;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 12px;
+    }
+
+    .specs-list li {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      padding: 5px 0;
+      border-bottom: 1px dashed rgba(255,255,255,0.06);
+    }
+
+    /* Cart Items */
+    .cart-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .cart-item img {
+      width: 72px;
+      height: 72px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .qty-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 1px solid var(--gold-1);
+      background: transparent;
+      color: var(--gold-2);
+      cursor: pointer;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: linear-gradient(135deg, #101930, #070b15);
+      border: 1px solid var(--gold-1);
+      color: var(--gold-2);
+      padding: 14px 22px;
+      border-radius: 14px;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.65);
+      z-index: 3000;
+      opacity: 0;
+      transform: translateY(20px);
+      pointer-events: none;
+      transition: all 0.35s ease;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Footer */
+    footer {
+      background: rgba(4, 6, 12, 0.95);
+      border-top: 1px solid var(--border-glass);
+      padding: 50px 4% 28px;
+      margin-top: 40px;
+    }
+
+    .footer-grid {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 32px;
+      margin-bottom: 32px;
+    }
+
+    footer h4 {
+      color: var(--gold-2);
+      margin-bottom: 14px;
+      font-size: 1rem;
+    }
+
+    footer a, footer p {
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    footer a:hover {
+      color: var(--gold-1);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 20px;
+      color: #7c879d;
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 768px) {
+      .product-modal-grid { grid-template-columns: 1fr; }
+      .hero { padding: 40px 24px; min-height: 440px; }
+      .nav-container { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-animated"></div>
+
+  <div class="demo-banner">
+    ⚠️ STRONA DEMONSTRACYJNA (DEMO) – Brak prawdziwej sprzedaży, płatności i wysyłki. Wszystko działa jako symulacja w przeglądarce.
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="nav-container">
+      <div class="logo" onclick="switchView('home')">
+        <span class="logo-icon">✦</span>
+        <span>GARNKI PREMIUM &amp; REALISTIC DOLLS</span>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="active" data-view="home" onclick="switchView('home'); return false;">Strona główna</a></li>
+        <li><a href="#garnki" data-view="garnki" onclick="switchView('garnki'); return false;">Garnki Premium</a></li>
+        <li><a href="#smart" data-view="smart" onclick="switchView('smart'); return false;">Inteligentne gotowanie</a></li>
+        <li><a href="#dolls" data-view="dolls" onclick="openDollsSection(); return false;">Realistic Dolls 18+</a></li>
+        <li><a href="#promocje" data-view="promocje" onclick="switchView('promocje'); return false;">Promocje</a></li>
+        <li><a href="#onas" data-view="onas" onclick="switchView('onas'); return false;">O nas</a></li>
+        <li><a href="#kontakt" data-view="kontakt" onclick="switchView('kontakt'); return false;">Kontakt</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="cart-btn" onclick="openCartModal()">
+          🛒 Koszyk <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="admin-toggle" onclick="openAdminModal()">⚙️ Admin DEMO</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HOME VIEW -->
+  <section id="view-home" class="view-section active">
+    <div class="hero">
+      <img class="hero-bg" src="https://images.unsplash.com/photo-1584990347449-a6f1d45b795c?auto=format&fit=crop&w=1400&q=80" alt="Garnki Premium" onerror="handleImgError(this, 'GARNKI PREMIUM')" />
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-tag">✦ Kolekcja Luksusowa DEMO 2026</span>
+        <h1>GARNKI PREMIUM – TECHNOLOGIA, KTÓRA ZMIENIA WSZYSTKO!</h1>
+        <p>Poznaj przyszłość gotowania i odkryj produkty, które przekraczają granice wyobraźni!</p>
+        <div class="btn-group">
+          <button class="btn-primary" onclick="switchView('garnki')">Odkryj produkty</button>
+          <button class="btn-secondary" onclick="switchView('promocje')">Zobacz promocje</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-header">
+      <h2>Bestsellery &amp; Polecane Kolekcje</h2>
+      <p>Wyselekcjonowane perełki naszego demonstracyjnego katalogu premium.</p>
+    </div>
+    <div class="products-grid" id="homeFeaturedGrid"></div>
+
+    <div class="section-header">
+      <h2>Opinie Klientów (DEMONSTRACYJNE)</h2>
+      <p>Przykładowe, fikcyjne recenzje wygenerowane wyłącznie na potrzeby testów i zabawy.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="product-rating">★★★★★ <small style="color:#a6b0c3">[DEMONSTRACYJNA]</small></div>
+        <p>„Ten garnek podobno gotuje szybciej niż moja babcia!”</p>
+        <div class="review-author">— Marek K., Miłośnik Kuchni</div>
+      </div>
+      <div class="review-card">
+        <div class="product-rating">★★★★★ <small style="color:#a6b0c3">[DEMONSTRACYJNA]</small></div>
+        <p>„Wygląda naprawdę luksusowo! Złote wykończenie robi ogromne wrażenie.”</p>
+        <div class="review-author">— Anna W., Projektantka Wnętrz</div>
+      </div>
+      <div class="review-card">
+        <div class="product-rating">★★★★★ <small style="color:#a6b0c3">[DEMONSTRACYJNA]</small></div>
+        <p>„Najbardziej futurystyczna kuchnia, jaką widziałem! AutoChef 3000 to hit.”</p>
+        <div class="review-author">— Tomasz Z., Entuzjasta Gadżetów</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GARNKI PREMIUM VIEW -->
+  <section id="view-garnki" class="view-section">
+    <div class="section-header">
+      <h2>Dział Garnki Premium</h2>
+      <p>Królewskie materiały, kosmiczna wytrzymałość i odrobina kulinarnego humoru.</p>
+    </div>
+    <div class="filter-bar">
+      <input type="text" id="potSearch" placeholder="🔍 Szukaj garnka..." oninput="renderPots()" />
+      <select id="potSort" onchange="renderPots()">
+        <option value="popular">Sortuj: Popularność</option>
+        <option value="priceAsc">Cena: rosnąco</option>
+        <option value="priceDesc">Cena: malejąco</option>
+        <option value="rating">Najwyżej oceniane</option>
+        <option value="newest">Najnowsze</option>
+      </select>
+      <select id="potType" onchange="renderPots()">
+        <option value="all">Wszystkie rodzaje</option>
+        <option value="single">Garnki pojedyncze</option>
+        <option value="set">Zestawy kuchenne</option>
+        <option value="smart">Garnki Smart</option>
+      </select>
+    </div>
+    <div class="products-grid" id="potsGrid"></div>
+  </section>
+
+  <!-- INTELIGENTNE GOTOWANIE VIEW -->
+  <section id="view-smart" class="view-section">
+    <div class="section-header">
+      <h2>Inteligentne Gotowanie</h2>
+      <p>Futurystyczne urządzenia kuchenne, które wyręczą Cię niemal we wszystkim.</p>
+    </div>
+    <div class="products-grid" id="smartGrid"></div>
+  </section>
+
+  <!-- REALISTIC DOLLS 18+ VIEW -->
+  <section id="view-dolls" class="view-section">
+    <div class="section-header">
+      <h2>REALISTIC DOLLS – EXCLUSIVE COLLECTION</h2>
+      <p>Dyskretna, luksusowa kolekcja dla dorosłych (18+). Estetyczna prezentacja w ciemnym stylu premium.</p>
+    </div>
+    <div class="products-grid" id="dollsGrid"></div>
+  </section>
+
+  <!-- PROMOCJE VIEW -->
+  <section id="view-promocje" class="view-section">
+    <div class="promo-timer-box">
+      <div>
+        <h3 style="font-family:'Playfair Display',serif; font-size:1.5rem; color:var(--gold-2);">🔥 Weekendowa Wyprzedaż DEMO</h3>
+        <p style="color:var(--text-muted); font-size:0.9rem;">Złap fikcyjne zniżki zanim licznik dotrze do zera!</p>
+      </div>
+      <div class="timer-digits">
+        <div class="timer-unit"><span id="tHours">12</span><small>Godz.</small></div>
+        <div class="timer-unit"><span id="tMins">45</span><small>Min.</small></div>
+        <div class="timer-unit"><span id="tSecs">00</span><small>Sek.</small></div>
+      </div>
+    </div>
+    <div class="products-grid" id="promoGrid"></div>
+  </section>
+
+  <!-- O NAS VIEW -->
+  <section id="view-onas" class="view-section">
+    <div class="glass-panel">
+      <div class="section-header">
+        <h2>O Nas – Projekt Demonstracyjny</h2>
+        <p>Elegancja luksusowego e-commerce połączona z humorem i nowoczesnym kodem.</p>
+      </div>
+      <p style="margin-bottom:14px; color:#d8dfed;">
+        <strong>GARNKI PREMIUM &amp; REALISTIC DOLLS</strong> to w pełni interaktywny projekt demonstracyjny stworzony wyłącznie do zabawy, testowania interfejsów użytkownika oraz prezentacji możliwości HTML5, CSS3 i JavaScript.
+      </p>
+      <p style="color:var(--text-muted);">
+        Wszystkie ceny, stany magazynowe, opinie klientów, zamówienia oraz płatności (BLIK DEMO, Karta DEMO, Pobranie DEMO) są symulowane lokalnie w przeglądarce przy użyciu <code>localStorage</code>. Żadne dane nie są wysyłane na serwer i nie odbywa się żadna prawdziwa sprzedaż.
+      </p>
+    </div>
+  </section>
+
+  <!-- KONTAKT VIEW -->
+  <section id="view-kontakt" class="view-section">
+    <div class="section-header">
+      <h2>Kontakt Demonstracyjny</h2>
+      <p>Masz pytanie o nasz projekt DEMO? Skorzystaj z danych poniżej.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="glass-panel">
+        <h3 style="color:var(--gold-2); margin-bottom:16px;">📞 Bezpośrednia Infolinia DEMO</h3>
+        <p style="font-size:1.5rem; font-weight:700; margin-bottom:12px;">+48 739 908 413</p>
+        <p style="color:var(--text-muted); margin-bottom:20px;">Godziny dostępności demonstracyjnej:<br>Pon – Pt: 09:00 – 18:00<br>Sobota: 10:00 – 14:00</p>
+        <a href="tel:+48739908413" class="btn-primary" style="display:inline-block; text-decoration:none;">📞 Zadzwoń teraz</a>
+      </div>
+      <div class="glass-panel">
+        <h3 style="color:var(--gold-2); margin-bottom:16px;">✉️ Formularz Kontaktowy DEMO</h3>
+        <form onsubmit="submitContactForm(event)">
+          <div class="form-group">
+            <label>Imię</label>
+            <input type="text" required placeholder="Jan Kowalski" />
+          </div>
+          <div class="form-group">
+            <label>E-mail</label>
+            <input type="email" required placeholder="jan@example.com" />
+          </div>
+          <div class="form-group">
+            <label>Wiadomość</label>
+            <textarea rows="4" required placeholder="Wpisz treść wiadomości demonstracyjnej..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;">Wyślij wiadomość DEMO</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:12px; font-size:1.2rem;">
+          <span class="logo-icon">✦</span>
+          <span>GARNKI PREMIUM &amp; DOLLS</span>
+        </div>
+        <p>Luksusowy sklep demonstracyjny. Wszystkie produkty, ceny oraz transakcje są fikcyjne i służą wyłącznie celom testowym.</p>
+      </div>
+      <div>
+        <h4>Kategorie</h4>
+        <a href="#garnki" onclick="switchView('garnki'); return false;">Garnki Premium</a>
+        <a href="#smart" onclick="switchView('smart'); return false;">Inteligentne gotowanie</a>
+        <a href="#dolls" onclick="openDollsSection(); return false;">Realistic Dolls 18+</a>
+        <a href="#promocje" onclick="switchView('promocje'); return false;">Promocje</a>
+      </div>
+      <div>
+        <h4>Kontakt DEMO</h4>
+        <p>📞 +48 739 908 413</p>
+        <p>✉️ demo@garnki-dolls.example</p>
+        <p>🕒 Pon–Pt: 9:00–18:00</p>
+      </div>
+      <div>
+        <h4>Informacje prawne</h4>
+        <p>⚠️ Strona wyłącznie demonstracyjna (brak prawdziwej sprzedaży i płatności).</p>
+        <p>🔞 Dział Realistic Dolls przeznaczony wyłącznie dla osób pełnoletnich (18+).</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 GARNKI PREMIUM &amp; REALISTIC DOLLS (DEMO). Projekt pokazowy.
+    </div>
+  </footer>
+
+  <!-- 18+ AGE GATE MODAL -->
+  <div class="modal-overlay" id="ageGateModal">
+    <div class="modal-box" style="max-width:480px; text-align:center;">
+      <span style="font-size:3rem;">🔞</span>
+      <h2 style="font-family:'Playfair Display',serif; color:var(--gold-2); margin:12px 0;">Weryfikacja Wieku 18+</h2>
+      <p style="color:var(--text-muted); margin-bottom:24px;">
+        Dział <strong>REALISTIC DOLLS – EXCLUSIVE COLLECTION</strong> zawiera estetyczne, nieeksplicytne prezentacje produktów dla dorosłych. Czy potwierdzasz, że masz ukończone 18 lat?
+      </p>
+      <div class="btn-group" style="justify-content:center;">
+        <button class="btn-primary" onclick="confirmAge(true)">Tak, mam 18+ lat</button>
+        <button class="btn-secondary" onclick="confirmAge(false)">Nie, wróć</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div class="modal-overlay" id="productModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('productModal')">&times;</button>
+      <div class="product-modal-grid" id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="modal-overlay" id="lightboxModal" onclick="closeModal('lightboxModal')">
+    <img id="lightboxImg" src="" alt="Powiększenie" style="max-width:92%; max-height:90vh; border-radius:14px; border:2px solid var(--gold-1);" />
+  </div>
+
+  <!-- CART MODAL -->
+  <div class="modal-overlay" id="cartModal">
+    <div class="modal-box" style="max-width:680px;">
+      <button class="modal-close" onclick="closeModal('cartModal')">&times;</button>
+      <h2 style="font-family:'Playfair Display',serif; color:var(--gold-2); margin-bottom:18px;">🛒 Twój Koszyk DEMO</h2>
+      <div id="cartItemsContainer"></div>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px; padding-top:16px; border-top:1px solid var(--border-glass);">
+        <strong style="font-size:1.2rem;">Suma: <span id="cartTotal" style="color:var(--gold-2);">0 zł</span></strong>
+        <button class="btn-primary" onclick="openCheckoutModal()">Przejdź do zamówienia</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal-overlay" id="checkoutModal">
+    <div class="modal-box" style="max-width:620px;">
+      <button class="modal-close" onclick="closeModal('checkoutModal')">&times;</button>
+      <h2 style="font-family:'Playfair Display',serif; color:var(--gold-2); margin-bottom:10px;">Zamówienie Demonstracyjne</h2>
+      <p style="color:var(--text-muted); font-size:0.84rem; margin-bottom:18px;">Nie pobieramy żadnych prawdziwych danych kart ani pieniędzy. To tylko symulacja.</p>
+      <form onsubmit="submitOrder(event)" id="checkoutForm">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+          <div class="form-group"><label>Imię</label><input id="ordName" required /></div>
+          <div class="form-group"><label>Nazwisko</label><input id="ordSurname" required /></div>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+          <div class="form-group"><label>E-mail</label><input id="ordEmail" type="email" required /></div>
+          <div class="form-group"><label>Telefon</label><input id="ordPhone" required /></div>
+        </div>
+        <div class="form-group"><label>Adres</label><input id="ordAddress" required /></div>
+        <div style="display:grid; grid-template-columns:1fr 2fr; gap:12px;">
+          <div class="form-group"><label>Kod pocztowy</label><input id="ordZip" required /></div>
+          <div class="form-group"><label>Miasto</label><input id="ordCity" required /></div>
+        </div>
+        <div class="form-group">
+          <label>Metoda płatności demonstracyjnej</label>
+          <select id="ordPay">
+            <option>BLIK DEMO</option>
+            <option>Karta DEMO</option>
+            <option>Płatność przy odbiorze DEMO</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;">Zatwierdź zamówienie DEMO</button>
+      </form>
+      <div id="orderSuccess" style="display:none; text-align:center; padding:20px 0;">
+        <div style="font-size:3rem;">🎉</div>
+        <h3 style="color:var(--gold-2); margin:12px 0;">GRATULACJE! TWOJE ZAMÓWIENIE DEMONSTRACYJNE ZOSTAŁO PRZYJĘTE!</h3>
+        <p id="orderSuccessDetails" style="color:var(--text-muted); margin-bottom:16px;"></p>
+        <p style="color:#ff8585; font-weight:600; font-size:0.88rem; margin-bottom:20px;">
+          Uwaga: Zamówienie nie zostało naprawdę wysłane i nie pobrano żadnych pieniędzy.
+        </p>
+        <button class="btn-primary" onclick="closeModal('checkoutModal')">Wróć do sklepu</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADMIN DEMO MODAL -->
+  <div class="modal-overlay" id="adminModal">
+    <div class="modal-box" style="max-width:860px;">
+      <button class="modal-close" onclick="closeModal('adminModal')">&times;</button>
+      <h2 style="font-family:'Playfair Display',serif; color:var(--gold-2); margin-bottom:16px;">⚙️ Panel Administracyjny DEMO (LocalStorage)</h2>
+      <div class="btn-group" style="margin-bottom:20px;">
+        <button class="btn-secondary" onclick="switchAdminTab('products')">Zarządzaj produktami</button>
+        <button class="btn-secondary" onclick="switchAdminTab('add')">Dodaj produkt</button>
+        <button class="btn-secondary" onclick="switchAdminTab('orders')">Fikcyjne zamówienia</button>
+      </div>
+
+      <div id="adminTabProducts"></div>
+
+      <div id="adminTabAdd" style="display:none;">
+        <form onsubmit="adminAddProduct(event)">
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+            <div class="form-group"><label>Nazwa produktu</label><input id="admTitle" required /></div>
+            <div class="form-group"><label>Cena (zł)</label><input id="admPrice" type="number" required /></div>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+            <div class="form-group">
+              <label>Kategoria</label>
+              <select id="admCat">
+                <option value="garnki">Garnki Premium</option>
+                <option value="smart">Inteligentne gotowanie</option>
+                <option value="dolls">Realistic Dolls 18+</option>
+              </select>
+            </div>
+            <div class="form-group"><label>URL zdjęcia</label><input id="admImg" placeholder="https://..." /></div>
+          </div>
+          <div class="form-group"><label>Opis</label><textarea id="admDesc" rows="3" required></textarea></div>
+          <button type="submit" class="btn-primary">Dodaj produkt do sklepu DEMO</button>
+        </form>
+      </div>
+
+      <div id="adminTabOrders" style="display:none;"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // Fallback SVG Generator so no image ever looks broken
+    function handleImgError(img, title) {
+      const safeTitle = (title || 'PREMIUM').slice(0, 22).replace(/[<>&"]/g, '');
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091124"/><stop offset="100%" stop-color="#1b1407"/></linearGradient></defs>
+        <rect width="600" height="420" fill="url(#g)"/>
+        <rect x="24" y="24" width="552" height="372" rx="18" fill="none" stroke="#d4af37" stroke-opacity="0.55" stroke-width="2"/>
+        <text x="300" y="195" text-anchor="middle" fill="#f6e29c" font-family="Georgia, serif" font-size="28" font-weight="bold">✦ ${safeTitle}</text>
+        <text x="300" y="235" text-anchor="middle" fill="#a6b0c3" font-family="Arial, sans-serif" font-size="14">GRAFIKA DEMONSTRACYJNA</text>
+      </svg>`;
+      img.onerror = null;
+      img.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    const DEFAULT_PRODUCTS = [
+      // Garnki Premium
+      {
+        id: 'p1', category: 'garnki', type: 'single', title: 'Garnek Premium Diamond X',
+        price: 499, oldPrice: 649, rating: 4.9, popular: 98, isNew: true, promo: true, best: true,
+        img: 'https://images.unsplash.com/photo-1584990347449-a6f1d45b795c?auto=format&fit=crop&w=800&q=80',
+        desc: 'Twardszy niż argumenty teściowej. Powłoka diamentowa sprawi, że nawet przypalony rosół zniknie bez śladu.',
+        specs: ['Pojemność: 5.5 L', 'Powłoka: Diamond Carbon X', 'Indukcja / Gaz / Piekarnik', 'Gwarancja DEMO: Dożywotnia']
+      },
+      {
+        id: 'p2', category: 'garnki', type: 'set', title: 'Zestaw Royal Cooking 12 elementów',
+        price: 1299, oldPrice: 1699, rating: 5.0, popular: 99, isNew: false, promo: true, best: true,
+        img: 'https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80',
+        desc: 'Komplet tak królewski, że zupa pomidorowa zaczyna smakować jak danie z restauracji Michelin.',
+        specs: ['Ilość elementów: 12', 'Stal szlachetna 18/10', 'Dno 7-warstwowe', 'Uchwyty złocone PVD']
+      },
+      {
+        id: 'p3', category: 'garnki', type: 'smart', title: 'Garnek SmartChef AI',
+        price: 899, oldPrice: null, rating: 4.8, popular: 94, isNew: true, promo: false, best: true,
+        img: 'https://images.unsplash.com/photo-1590794056226-79ef3a8147e1?auto=format&fit=crop&w=800&q=80',
+        desc: 'SmartChef AI – garnek tak inteligentny, że sam pilnuje gotowania, kontroluje temperaturę i przypomina o obiedzie. Ty odpoczywasz, on pracuje!',
+        specs: ['Łączność: Wi-Fi / Bluetooth', 'Asystent głosowy DEMO', 'Czujnik temperatury 0.1°C', 'Aplikacja mobilna']
+      },
+      {
+        id: 'p4', category: 'garnki', type: 'single', title: 'Garnek NeverStick Pro',
+        price: 699, oldPrice: 799, rating: 4.7, popular: 86, isNew: false, promo: true, best: false,
+        img: 'https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&w=800&q=80',
+        desc: 'Do tego garnka nie przywiera nawet zły humor w poniedziałek rano.',
+        specs: ['Pojemność: 4.2 L', 'Technologia Anti-Stick Turbo', 'Odporność do 300°C', 'Można myć w zmywarce']
+      },
+      {
+        id: 'p5', category: 'garnki', type: 'smart', title: 'Inteligentny garnek AutoChef 3000',
+        price: 1499, oldPrice: 1899, rating: 4.9, popular: 92, isNew: true, promo: true, best: false,
+        img: 'https://images.unsplash.com/photo-1544233726-9f1d2b27be8b?auto=format&fit=crop&w=800&q=80',
+        desc: 'Posiada 42 programy automatyczne i 1 tajny przycisk „Uratuj mój obiad”.',
+        specs: ['Moc: 1800 W', 'Ekran OLED HD', 'Auto-mieszanie 360°', 'Timer do 24 godzin']
+      },
+      {
+        id: 'p6', category: 'garnki', type: 'set', title: 'Zestaw Gold Edition',
+        price: 1899, oldPrice: 2299, rating: 5.0, popular: 96, isNew: true, promo: true, best: true,
+        img: 'https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=800&q=80',
+        desc: 'Złoto 24-karatowe w wersji DEMO. Sąsiedzi będą pytać, czy gotujesz dla szejka.',
+        specs: ['Wykończenie: Gold Mirror', 'Liczba elementów: 8', 'Pokrywki ze szkła hartowanego', 'Certyfikat DEMO']
+      },
+
+      // Inteligentne gotowanie
+      {
+        id: 's1', category: 'smart', type: 'smart', title: 'Garnek Samogotujący QuantumPot',
+        price: 1599, oldPrice: null, rating: 4.9, popular: 91, isNew: true, promo: false, best: true,
+        img: 'https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&fit=crop&w=800&q=80',
+        desc: 'Gotuje, miesza, pilnuje i teoretycznie nawet sprząta kuchnię (w wersji beta 2029).',
+        specs: ['AI Recipe Engine', 'Sterowanie głosem', 'Cicha praca 25 dB', 'Pojemność: 6 L']
+      },
+      {
+        id: 's2', category: 'smart', type: 'smart', title: 'Inteligentna Patelnia AeroFry AI',
+        price: 749, oldPrice: 899, rating: 4.8, popular: 88, isNew: true, promo: true, best: false,
+        img: 'https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?auto=format&fit=crop&w=800&q=80',
+        desc: 'Sama wie, kiedy stek jest medium rare, a kiedy przesadziłeś z ogniem.',
+        specs: ['Średnica: 28 cm', 'Czujnik dymu', 'LED ring statusu', 'Powłoka tytanowa']
+      },
+      {
+        id: 's3', category: 'smart', type: 'smart', title: 'Automatyczny Robot Kuchenny RoboBistro',
+        price: 2999, oldPrice: 3499, rating: 5.0, popular: 95, isNew: true, promo: true, best: true,
+        img: 'https://images.unsplash.com/photo-1595257841889-eca2678454e2?auto=format&fit=crop&w=800&q=80',
+        desc: 'Zastępuje trzech kucharzy, mikser, blender i wymówki, że nie umiesz gotować.',
+        specs: ['Ekran dotykowy 10"', 'Waga wbudowana', '500 przepisów DEMO', 'Funkcja parowaru']
+      },
+      {
+        id: 's4', category: 'smart', type: 'smart', title: 'Garnek Sterowany Telefonem AppCook X',
+        price: 1199, oldPrice: null, rating: 4.7, popular: 82, isNew: false, promo: false, best: false,
+        img: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80',
+        desc: 'Włączasz bigos z kanapy, a pachnie jak u babci w niedzielę.',
+        specs: ['Aplikacja iOS/Android DEMO', 'Powiadomienia Push', 'Tryb Keep Warm', 'Moc: 1600 W']
+      },
+      {
+        id: 's5', category: 'smart', type: 'smart', title: 'Urządzenie Obiad-O-Mat Pro',
+        price: 2199, oldPrice: 2599, rating: 4.8, popular: 87, isNew: true, promo: true, best: false,
+        img: 'https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80',
+        desc: 'Wrzucasz składniki, wciskasz przycisk, a resztę robi czysta magia inżynierii.',
+        specs: ['Automatyczne dozowanie przypraw', 'Czyszczenie parowe', 'Klasa A+++', 'Kolor: Onyx Gold']
+      },
+
+      // Realistic Dolls 18+ (aesthetic, non-explicit presentation)
+      {
+        id: 'd1', category: 'dolls', type: 'doll', title: 'Luna Velvet Edition (Silikon Platinum)',
+        price: 6499, oldPrice: 7299, rating: 4.9, popular: 94, isNew: true, promo: true, best: true,
+        img: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80',
+        desc: 'Kolekcjonerski model premium o wyjątkowo miękkiej strukturze silikonu medycznego i pełnym przegubowym szkielecie.',
+        specs: ['Materiał: Platinum Silicone', 'Wzrost: 165 cm', 'Szkielet: Stal nierdzewna EVO', 'Styl: Elegancki wieczorowy']
+      },
+      {
+        id: 'd2', category: 'dolls', type: 'doll', title: 'Victoria Royal Collection 18+',
+        price: 7899, oldPrice: null, rating: 5.0, popular: 97, isNew: true, promo: false, best: true,
+        img: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80',
+        desc: 'Ręcznie wykańczane detale, realistyczna faktura skóry oraz luksusowa garderoba prezentacyjna.',
+        specs: ['Materiał: Medyczny silikon klasy A', 'Wzrost: 168 cm', 'Waga: 34 kg', 'Dyskretne opakowanie DEMO']
+      },
+      {
+        id: 'd3', category: 'dolls', type: 'doll', title: 'Sophia Noir Series (TPE Premium)',
+        price: 4999, oldPrice: 5799, rating: 4.8, popular: 89, isNew: false, promo: true, best: false,
+        img: 'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80',
+        desc: 'Minimalistyczna, elegancka edycja kolekcjonerska zaprojektowana z myślą o estetyce i trwałości.',
+        specs: ['Materiał: TPE Ultra-Soft', 'Wzrost: 162 cm', 'Pełna artykulacja stawów', 'Wariant: Classic Noir']
+      },
+      {
+        id: 'd4', category: 'dolls', type: 'doll', title: 'Elena Gold Prestige Edition',
+        price: 8999, oldPrice: 9999, rating: 5.0, popular: 95, isNew: true, promo: true, best: true,
+        img: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80',
+        desc: 'Flagowy model demonstracyjny kolekcji Exclusive. Wyjątkowa dbałość o proporcje i naturalne wykończenie.',
+        specs: ['Materiał: Platinum Silicone HD', 'Wzrost: 170 cm', 'Głowa: Wymienna magnetyczna', 'Zestaw pielęgnacyjny DEMO']
+      }
+    ];
+
+    let products = JSON.parse(localStorage.getItem('demo_products')) || DEFAULT_PRODUCTS;
+    let cart = JSON.parse(localStorage.getItem('demo_cart')) || [];
+    let orders = JSON.parse(localStorage.getItem('demo_orders')) || [];
+    let ageConfirmed = false;
+
+    function saveData() {
+      localStorage.setItem('demo_products', JSON.stringify(products));
+      localStorage.setItem('demo_cart', JSON.stringify(cart));
+      localStorage.setItem('demo_orders', JSON.stringify(orders));
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2800);
+    }
+
+    function switchView(view) {
+      document.querySelectorAll('.view-section').forEach(s => s.classList.remove('active'));
+      document.getElementById('view-' + view).classList.add('active');
+      document.querySelectorAll('.nav-links a').forEach(a => {
+        a.classList.toggle('active', a.dataset.view === view);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      renderAll();
+    }
+
+    function openDollsSection() {
+      if (ageConfirmed) {
+        switchView('dolls');
+      } else {
+        document.getElementById('ageGateModal').classList.add('open');
+      }
+    }
+
+    function confirmAge(ok) {
+      closeModal('ageGateModal');
+      if (ok) {
+        ageConfirmed = true;
+        switchView('dolls');
+      } else {
+        showToast('Dostęp do działu 18+ został zablokowany.');
+      }
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+    }
+
+    function openLightbox(src) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxModal').classList.add('open');
+    }
+
+    function createProductCard(p) {
+      const stars = '★'.repeat(Math.round(p.rating)) + '☆'.repeat(5 - Math.round(p.rating));
+      return `
+        <div class="product-card">
+          <div class="card-badges">
+            ${p.promo ? '<span class="badge badge-promo">Promocja</span>' : ''}
+            ${p.best ? '<span class="badge badge-best">Bestseller</span>' : ''}
+            ${p.category === 'dolls' ? '<span class="badge badge-18">18+</span>' : ''}
+          </div>
+          <div class="product-img-wrap" onclick="openLightbox('${p.img}')">
+            <img src="${p.img}" alt="${p.title}" onerror="handleImgError(this, '${p.title.replace(/'/g, '')}')" />
+          </div>
+          <div class="product-body">
+            <div class="product-rating">${stars} (${p.rating})</div>
+            <div class="product-title">${p.title}</div>
+            <div class="product-desc">${p.desc}</div>
+            <div class="product-price-row">
+              <span class="price-current">${p.price} zł</span>
+              ${p.oldPrice ? `<span class="price-old">${p.oldPrice} zł</span>` : ''}
+            </div>
+            <div class="product-actions">
+              <button class="btn-view" onclick="openProductModal('${p.id}')">Zobacz produkt</button>
+              <button class="btn-add" onclick="addToCart('${p.id}')">Dodaj do koszyka</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderHome() {
+      const featured = products.filter(p => p.category !== 'dolls' && (p.best || p.promo)).slice(0, 6);
+      document.getElementById('homeFeaturedGrid').innerHTML = featured.map(createProductCard).join('');
+    }
+
+    function renderPots() {
+      let list = products.filter(p => p.category === 'garnki');
+      const q = (document.getElementById('potSearch').value || '').toLowerCase();
+      const sort = document.getElementById('potSort').value;
+      const type = document.getElementById('potType').value;
+
+      if (q) list = list.filter(p => p.title.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q));
+      if (type !== 'all') list = list.filter(p => p.type === type);
+
+      if (sort === 'priceAsc') list.sort((a, b) => a.price - b.price);
+      if (sort === 'priceDesc') list.sort((a, b) => b.price - a.price);
+      if (sort === 'rating') list.sort((a, b) => b.rating - a.rating);
+      if (sort === 'newest') list.sort((a, b) => (b.isNew ? 1 : 0) - (a.isNew ? 1 : 0));
+      if (sort === 'popular') list.sort((a, b) => b.popular - a.popular);
+
+      document.getElementById('potsGrid').innerHTML = list.map(createProductCard).join('');
+    }
+
+    function renderSmart() {
+      document.getElementById('smartGrid').innerHTML = products.filter(p => p.category === 'smart').map(createProductCard).join('');
+    }
+
+    function renderDolls() {
+      document.getElementById('dollsGrid').innerHTML = products.filter(p => p.category === 'dolls').map(createProductCard).join('');
+    }
+
+    function renderPromos() {
+      document.getElementById('promoGrid').innerHTML = products.filter(p => p.promo).map(createProductCard).join('');
+    }
+
+    function renderAll() {
+      renderHome();
+      renderPots();
+      renderSmart();
+      renderDolls();
+      renderPromos();
+      updateCartBadge();
+    }
+
+    function openProductModal(id) {
+      const p = products.find(x => x.id === id);
+      if (!p) return;
+      document.getElementById('productModalContent').innerHTML = `
+        <div>
+          <img src="${p.img}" alt="${p.title}" onclick="openLightbox('${p.img}')" onerror="handleImgError(this, '${p.title.replace(/'/g, '')}')" />
+          <p style="font-size:0.78rem; color:var(--text-muted); margin-top:8px;">Kliknij zdjęcie, aby powiększyć.</p>
+        </div>
+        <div>
+          <div class="product-rating">★★★★★ (${p.rating}/5.0)</div>
+          <h2 style="font-family:'Playfair Display',serif; margin:6px 0 12px;">${p.title}</h2>
+          <div class="product-price-row">
+            <span class="price-current" style="font-size:1.7rem;">${p.price} zł</span>
+            ${p.oldPrice ? `<span class="price-old">${p.oldPrice} zł</span>` : ''}
+          </div>
+          <p style="color:#d6dceb; font-size:0.94rem; margin-bottom:12px;">${p.desc}</p>
+          <ul class="specs-list">
+            ${(p.specs || ['Produkt demonstracyjny premium']).map(s => `<li>✦ ${s}</li>`).join('')}
+          </ul>
+          <button class="btn-primary" style="width:100%;" onclick="addToCart('${p.id}'); closeModal('productModal');">Dodaj do koszyka DEMO</button>
+        </div>
+      `;
+      document.getElementById('productModal').classList.add('open');
+    }
+
+    // Cart logic
+    function addToCart(id) {
+      const p = products.find(x => x.id === id);
+      if (!p) return;
+      const existing = cart.find(i => i.id === id);
+      if (existing) existing.qty++;
+      else cart.push({ id: p.id, title: p.title, price: p.price, img: p.img, qty: 1 });
+      saveData();
+      updateCartBadge();
+      showToast(`Dodano do koszyka: ${p.title}`);
+    }
+
+    function updateCartBadge() {
+      const count = cart.reduce((s, i) => s + i.qty, 0);
+      document.getElementById('cartBadge').textContent = count;
+    }
+
+    function openCartModal() {
+      renderCartItems();
+      document.getElementById('cartModal').classList.add('open');
+    }
+
+    function renderCartItems() {
+      const container = document.getElementById('cartItemsContainer');
+      if (!cart.length) {
+        container.innerHTML = '<p style="color:var(--text-muted); padding:20px 0;">Twój koszyk DEMO jest pusty.</p>';
+        document.getElementById('cartTotal').textContent = '0 zł';
+        return;
+      }
+      container.innerHTML = cart.map(item => `
+        <div class="cart-item">
+          <img src="${item.img}" alt="${item.title}" onerror="handleImgError(this, '${item.title.replace(/'/g, '')}')" />
+          <div style="flex:1;">
+            <div style="font-weight:600; font-size:0.95rem;">${item.title}</div>
+            <div style="color:var(--gold-2); font-size:0.86rem;">${item.price} zł</div>
+          </div>
+          <div class="qty-controls">
+            <button class="qty-btn" onclick="changeQty('${item.id}', -1)">-</button>
+            <span>${item.qty}</span>
+            <button class="qty-btn" onclick="changeQty('${item.id}', 1)">+</button>
+            <button class="qty-btn" style="border-color:var(--accent-red); color:var(--accent-red);" onclick="removeCartItem('${item.id}')">&times;</button>
+          </div>
+        </div>
+      `).join('');
+      const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      document.getElementById('cartTotal').textContent = `${total} zł`;
+    }
+
+    function changeQty(id, delta) {
+      const item = cart.find(i => i.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) cart = cart.filter(i => i.id !== id);
+      saveData();
+      renderCartItems();
+      updateCartBadge();
+    }
+
+    function removeCartItem(id) {
+      cart = cart.filter(i => i.id !== id);
+      saveData();
+      renderCartItems();
+      updateCartBadge();
+    }
+
+    // Checkout DEMO
+    function openCheckoutModal() {
+      if (!cart.length) {
+        showToast('Dodaj najpierw produkt do koszyka!');
+        return;
+      }
+      closeModal('cartModal');
+      document.getElementById('checkoutForm').style.display = 'block';
+      document.getElementById('orderSuccess').style.display = 'none';
+      document.getElementById('checkoutModal').classList.add('open');
+    }
+
+    function submitOrder(e) {
+      e.preventDefault();
+      const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const orderId = 'DEMO-' + Math.floor(100000 + Math.random() * 900000);
+      const order = {
+        id: orderId,
+        date: new Date().toLocaleString('pl-PL'),
+        customer: document.getElementById('ordName').value + ' ' + document.getElementById('ordSurname').value,
+        method: document.getElementById('ordPay').value,
+        total,
+        items: [...cart]
+      };
+      orders.unshift(order);
+      cart = [];
+      saveData();
+      updateCartBadge();
+
+      document.getElementById('checkoutForm').style.display = 'none';
+      document.getElementById('orderSuccessDetails').innerHTML =
+        `Numer zamówienia: <strong>${orderId}</strong><br>Łączna wartość: <strong>${total} zł</strong><br>Metoda: <strong>${order.method}</strong>`;
+      document.getElementById('orderSuccess').style.display = 'block';
+    }
+
+    // Contact form DEMO
+    function submitContactForm(e) {
+      e.preventDefault();
+      e.target.reset();
+      showToast('Wiadomość DEMO została wysłana (symulacja).');
+    }
+
+    // Admin Panel DEMO
+    function openAdminModal() {
+      switchAdminTab('products');
+      document.getElementById('adminModal').classList.add('open');
+    }
+
+    function switchAdminTab(tab) {
+      document.getElementById('adminTabProducts').style.display = tab === 'products' ? 'block' : 'none';
+      document.getElementById('adminTabAdd').style.display = tab === 'add' ? 'block' : 'none';
+      document.getElementById('adminTabOrders').style.display = tab === 'orders' ? 'block' : 'none';
+      if (tab === 'products') renderAdminProducts();
+      if (tab === 'orders') renderAdminOrders();
+    }
+
+    function renderAdminProducts() {
+      document.getElementById('adminTabProducts').innerHTML = products.map(p => `
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid rgba(255,255,255,0.08); flex-wrap:wrap;">
+          <div>
+            <strong>${p.title}</strong> <small style="color:var(--text-muted);">(${p.category})</small>
+            <div style="color:var(--gold-2); font-size:0.86rem;">${p.price} zł</div>
+          </div>
+          <div style="display:flex; gap:8px;">
+            <button class="btn-secondary" style="padding:6px 12px; font-size:0.74rem;" onclick="adminEditPrice('${p.id}')">Zmień cenę</button>
+            <button class="btn-danger" style="padding:6px 12px; font-size:0.74rem;" onclick="adminDeleteProduct('${p.id}')">Usuń</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function adminEditPrice(id) {
+      const p = products.find(x => x.id === id);
+      const val = prompt(`Nowa cena dla "${p.title}" (zł):`, p.price);
+      if (val && !isNaN(val)) {
+        p.price = Number(val);
+        saveData();
+        renderAdminProducts();
+        renderAll();
+        showToast('Cena zaktualizowana lokalnie!');
+      }
+    }
+
+    function adminDeleteProduct(id) {
+      products = products.filter(x => x.id !== id);
+      saveData();
+      renderAdminProducts();
+      renderAll();
+      showToast('Produkt usunięty z katalogu DEMO.');
+    }
+
+    function adminAddProduct(e) {
+      e.preventDefault();
+      const newP = {
+        id: 'u' + Date.now(),
+        title: document.getElementById('admTitle').value,
+        price: Number(document.getElementById('admPrice').value),
+        category: document.getElementById('admCat').value,
+        type: 'single',
+        rating: 5.0,
+        popular: 90,
+        isNew: true,
+        promo: false,
+        best: false,
+        img: document.getElementById('admImg').value || 'https://images.unsplash.com/photo-1584990347449-a6f1d45b795c?auto=format&fit=crop&w=800&q=80',
+        desc: document.getElementById('admDesc').value,
+        specs: ['Produkt dodany w panelu Admin DEMO']
+      };
+      products.unshift(newP);
+      saveData();
+      e.target.reset();
+      renderAll();
+      switchAdminTab('products');
+      showToast('Dodano nowy produkt DEMO!');
+    }
+
+    function renderAdminOrders() {
+      const box = document.getElementById('adminTabOrders');
+      if (!orders.length) {
+        box.innerHTML = '<p style="color:var(--text-muted);">Brak fikcyjnych zamówień.</p>';
+        return;
+      }
+      box.innerHTML = orders.map(o => `
+        <div style="padding:12px; border:1px solid var(--border-glass); border-radius:12px; margin-bottom:10px;">
+          <strong>${o.id}</strong> — ${o.customer} (${o.date})<br>
+          <span style="color:var(--gold-2);">${o.total} zł</span> | ${o.method}
+        </div>
+      `).join('');
+    }
+
+    // Countdown Timer
+    let totalSecs = 12 * 3600 + 45 * 60;
+    setInterval(() => {
+      if (totalSecs > 0) totalSecs--;
+      const h = String(Math.floor(totalSecs / 3600)).padStart(2, '0');
+      const m = String(Math.floor((totalSecs % 3600) / 60)).padStart(2, '0');
+      const s = String(totalSecs % 60).padStart(2, '0');
+      document.getElementById('tHours').textContent = h;
+      document.getElementById('tMins').textContent = m;
+      document.getElementById('tSecs').textContent = s;
+    }, 1000);
+
+    // Initialize
+    renderAll();
+  </script>
+</body>
+</html>
